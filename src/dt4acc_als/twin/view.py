@@ -78,6 +78,6 @@ class ALSView(View):
             rec_x = self.process_variables[rcmd_x]
             rec_y = self.process_variables[rcmd_y]
             vx = to_x.forward(pos.x)
-            vy = to_y.forward(pos.x)
+            vy = to_y.forward(pos.y)
             rec_x.set(vx)
             rec_y.set(vy)
